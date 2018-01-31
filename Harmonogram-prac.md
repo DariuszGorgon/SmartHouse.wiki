@@ -4,5 +4,5 @@
 * ~~14 XI - Wstępny panel GUI pozwalający zaobserwować zmiany przez użytkownika~~
 * ~~24 I - Ukończenie GUI oraz poprawa responsywności programu~~
 
-> Responsywność kodu zawsze można poprawić.> Nie zawsze z oczekiwanym skutkiem 
+> Responsywność kodu zawsze można poprawić... Nie zawsze z oczekiwanym skutkiem 
 
